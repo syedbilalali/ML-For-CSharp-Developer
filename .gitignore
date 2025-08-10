@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Introduction/IntroductionML/.vs/IntroductionML
+/Introduction/IntroductionML/obj/Debug/net8.0
+/Introduction/IntroductionML/obj
